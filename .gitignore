@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+venv/
+.env
+leave.db
+leave_backup.db
